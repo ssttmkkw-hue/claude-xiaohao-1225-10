@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<title>東京ブルース 新宿篇「ころもへん」</title>
+<meta name="claude:search" content="東京を舞台にした日本語のビジュアルノベル短編。写真の課題を抱えた大学生が、新宿で名前を名乗れない少女たちと、メモ帳を持った警官に出会う。立ち絵、選択肢、書類を並べる小さな推理、セーブとロード、自動再生、履歴つき。ギャルゲー、サウンドノベル。">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#11131b">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<div id="game" data-scene="title">
+  <div id="stage" aria-hidden="true">
+    <canvas id="bgA" class="bg"></canvas><canvas id="bgB" class="bg"></canvas>
+    <div id="chars"></div>
+    <canvas id="rain"></canvas>
+    <div id="cg"></div>
+    <div id="shade"></div>
+  </div>
+  <div id="prop"></div>
+  <div id="kanji" aria-live="polite"></div>
+  <div id="povtag" hidden></div>
+
+  <div id="box" hidden>
+    <div id="who"></div>
+    <div id="text" aria-live="polite"></div>
+    <div id="next" aria-hidden="true"></div>
+  </div>
+  <div id="choices" hidden></div>
+
+  <nav id="bar" hidden aria-label="操作">
+    <button data-act="auto">オート</button>
+    <button data-act="skip">スキップ</button>
+    <button data-act="log">履歴</button>
+    <button data-act="save">セーブ</button>
+    <button data-act="load">ロード</button>
+    <button data-act="menu">設定</button>
+  </nav>
+
+  <div id="full" hidden></div>
+  <div id="panel" hidden role="dialog" aria-modal="true"></div>
+  <div id="toast" role="status"></div>
+</div>
+<script>window.SCENARIO=[];</script>
+<script src="assets/manifest.js"></script>
+<script src="scenario/00.js"></script>
+<script src="scenario/01.js"></script>
+<script src="scenario/02.js"></script>
+<script src="scenario/03.js"></script>
+<script src="scenario/04.js"></script>
+<script src="scenario/05.js"></script>
+<script src="scenario/06.js"></script>
+<script src="scenario/07.js"></script>
+<script src="scenario/08.js"></script>
+<script src="scenario/props.js"></script>
+<script src="js/glyphs.js"></script>
+<script src="js/audio.js"></script>
+<script src="js/backdrop.js"></script>
+<script src="js/engine.js"></script>
+</body>
+</html>
